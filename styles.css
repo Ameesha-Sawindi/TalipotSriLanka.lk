@@ -1,0 +1,80 @@
+
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ed;
+    color: #333;
+}
+
+/* Navigation */
+
+header {
+    background-color: #254b38;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Main Section */
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background-color: #e6eadc;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+/* Button */
+
+.btn {
+    background-color: #254b38;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* About Section */
+
+.about {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #254b38;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
